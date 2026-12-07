@@ -1,43 +1,81 @@
-<h1 align="center">Muhammad Ibrahiem Husein</h1>
-
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=3000&pause=900&color=E5243B&center=true&vCenter=true&width=560&lines=Siswa+RPL+SMK+Negeri+1+Wonosobo;Web+Developer+(PHP+%7C+Laravel+%7C+MySQL);%22Usaha+tidak+akan+mengkhianati+hasil.%22" alt="Typing SVG" />
+  <img src="banner.svg" alt="Muhammad Ibrahiem Husein – Web Developer" width="100%">
 </p>
 
 <p align="center">
-  <a href="https://brahim23951.github.io"><img src="https://img.shields.io/badge/Portofolio-brahim23951.github.io-e5243b?style=for-the-badge" alt="Portofolio"></a>
-  <a href="mailto:muhammadibrahiem82@gmail.com"><img src="https://img.shields.io/badge/Email-Hubungi_saya-0d1117?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=2800&pause=900&color=4CC2FF&center=true&vCenter=true&width=620&lines=Membangun+aplikasi+web+dari+nol;Belajar+lewat+proyek+nyata;%22Usaha+tidak+akan+mengkhianati+hasil.%22" alt="Typing SVG" />
+</p>
+
+<p align="center">
+  <a href="https://brahim23951.github.io"><img src="https://img.shields.io/badge/PORTOFOLIO-brahim23951.github.io-e5243b?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portofolio"></a>
+  <a href="mailto:muhammadibrahiem82@gmail.com"><img src="https://img.shields.io/badge/EMAIL-HUBUNGI_SAYA-0d1527?style=for-the-badge&logo=gmail&logoColor=e5243b" alt="Email"></a>
+  <img src="https://img.shields.io/badge/STATUS-OPEN_TO_PROJECTS-2ea44f?style=for-the-badge" alt="Status">
 </p>
 
 ---
 
-### Tentang saya
+## `whoami`
 
-Siswa kelas XII Rekayasa Perangkat Lunak di SMK Negeri 1 Wonosobo. Saya suka membangun aplikasi web, belajar lewat proyek nyata, dan terus mencoba teknologi baru. Di luar kode, saya suka bermain sepak bola.
+```js
+const ibrahiem = {
+  nama: "Muhammad Ibrahiem Husein",
+  sekolah: "SMK Negeri 1 Wonosobo",
+  jurusan: "Rekayasa Perangkat Lunak (XII RPL)",
+  fokus: ["Web Development", "Database", "UI yang rapi"],
+  sedangDipelajari: ["Laravel", "Struktur proyek & dokumentasi"],
+  hobi: ["Sepak bola", "Belajar teknologi baru"],
+  motto: "Usaha tidak akan mengkhianati hasil.",
+};
+```
 
-### Tech stack
+## Tech stack
 
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,php,laravel,mysql,java,python,git,github" alt="Tech stack" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,php,laravel,mysql,java,python,git,github,vscode&perline=10" alt="Tech stack" />
 </p>
 
-### Proyek
+## Proyek
 
-| Proyek | Deskripsi | Teknologi |
-|---|---|---|
-| [projek-web-kopi](https://github.com/brahim23951/projek-web-kopi) | Dare Coffee: aplikasi pemesanan dan pengelolaan produk kopi (pengguna, admin, stok, laporan penjualan) | PHP, MySQL |
-| [php-my-admin-](https://github.com/brahim23951/php-my-admin-) | Proyek PHP dengan pengelolaan basis data MySQL | PHP, MySQL |
-| [projek-java](https://github.com/brahim23951/projek-java) | Proyek latihan dasar pemrograman Java | Java |
-| [python-drive](https://github.com/brahim23951/python-drive) | Proyek latihan Python | Python |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/brahim23951/projek-web-kopi">Dare Coffee</a></h3>
+      Aplikasi pemesanan dan pengelolaan produk kopi: fitur pengguna, admin, stok, dan laporan penjualan.<br><br>
+      <img src="https://skillicons.dev/icons?i=php,mysql,html,css" alt="">
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/brahim23951/php-my-admin-">PHP &amp; MySQL</a></h3>
+      Latihan pengelolaan data dengan PHP dan basis data MySQL.<br><br>
+      <img src="https://skillicons.dev/icons?i=php,mysql" alt="">
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/brahim23951/projek-java">Projek Java</a></h3>
+      Proyek latihan dasar pemrograman Java.<br><br>
+      <img src="https://skillicons.dev/icons?i=java" alt="">
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/brahim23951/python-drive">Python Drive</a></h3>
+      Proyek latihan Python.<br><br>
+      <img src="https://skillicons.dev/icons?i=python" alt="">
+    </td>
+  </tr>
+</table>
 
-Semua proyek lengkap ada di [tab Repositories](https://github.com/brahim23951?tab=repositories).
+Daftar lengkap ada di [tab Repositories](https://github.com/brahim23951?tab=repositories).
 
-### Sedang saya pelajari
+## Statistik GitHub
 
-- Laravel dan pengembangan aplikasi web yang lebih besar
-- Merapikan struktur proyek dan dokumentasi (README) tiap repository
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=brahim23951&show_icons=true&hide_border=true&bg_color=0d1527&title_color=e5243b&text_color=c7d0e0&icon_color=4cc2ff" alt="Statistik GitHub" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=brahim23951&layout=compact&hide_border=true&bg_color=0d1527&title_color=e5243b&text_color=c7d0e0" alt="Bahasa teratas" />
+</p>
 
-### Hubungi saya
+## Hubungi saya
 
-- Portofolio: [brahim23951.github.io](https://brahim23951.github.io)
-- Email: [muhammadibrahiem82@gmail.com](mailto:muhammadibrahiem82@gmail.com)
+<p align="center">
+  <a href="https://brahim23951.github.io">Portofolio</a> ·
+  <a href="mailto:muhammadibrahiem82@gmail.com">Email</a> ·
+  <a href="https://github.com/brahim23951">GitHub</a>
+</p>
